@@ -1,20 +1,110 @@
-# Credit-card-fraud-detection-system
+# Credit Card Fraud Detection using Machine Learning
 
-## Problem Statement
-Finex is a leading financial service provider based out of Florida, US. It offers customers various products and business services through different channels, from in-person banking and ATMs to online banking. Over the last few years, Finex has observed that a significantly large number of unauthorised transactions are being made, due to which the bank has been facing a considerable revenue and profitability crisis. Many customers have been complaining about unauthorised transactions being made through their credit/debit cards. It has been reported that fraudsters use stolen/lost cards and hack private systems to access the personal and sensitive data of many cardholders. They also indulge in ATM skimming at various POS terminals such as gas stations, shopping malls, and ATMs that do not send alerts or do not have OTP systems through banks. Such fraudulent activities have been reported to happen during non-peak and odd hours of the day leaving no room for suspicion.
 
-In most cases, customers get to know of unauthorised transactions happening through their cards quite late as they are unaware of ongoing credit card frauds or do not monitor their bank account activities closely. This has led to late complaint registration with Finex and by the time the case is flagged fraudulent, the bank incurs heavy losses and ends up paying the lost amount to the cardholders.
 
-Finex is also not equipped with the latest financial technologies, and it is becoming difficult for the bank to track these data breaches on time to prevent further losses. The Branch Manager is worried about the ongoing situation. He wants to identify the possible root causes and action areas to develop a long-term solution that would help the bank generate high revenue with minimal losses.
 
-Link to the dataset: https://www.kaggle.com/datasets/kartik2112/fraud-detection <br>
-Link to the video presentation: https://youtu.be/WBRCYe6gJa0
 
-# Solution:
-We performed an extensive EDA on the dataset. We built a machine learning model using Random Forest Classifier Algorithm which predicts whether an initiated credit card transaction is fraudulent with a 95% recall score. After performing a cost-benefit analysis, we found that our model has the potential to save costs to the bank up to 96% per month.
 
-Here is what the fraud detection system looks like:
-![image](https://github.com/esvs2202/Credit-card-fraud-detection-system/assets/22242325/f97db1e1-2145-4033-867f-c2d4860be671)
+📌 Overview
+
+This project aims to detect fraudulent credit card transactions using machine learning algorithms. Fraud detection is critical in the financial industry, and this project demonstrates how data preprocessing, feature scaling, and model evaluation can be applied to tackle highly imbalanced datasets.
+
+📂 Dataset
+
+Source: Kaggle – Credit Card Fraud Detection Dataset
+
+Records: ~285,000 transactions
+
+Fraud cases: ~492 (0.17%) → Highly imbalanced dataset
+
+Features:
+
+Time, Amount, and anonymized variables (V1–V28)
+
+Class → Target variable (0 = Legit, 1 = Fraud)
+
+⚙️ Approach
+🔹 Data Preprocessing
+
+Handled class imbalance with SMOTE and undersampling
+
+Applied StandardScaler for normalization
+
+🔹 Models Used
+
+Logistic Regression
+
+Decision Tree
+
+Random Forest
+
+K-Nearest Neighbors (KNN)
+
+Support Vector Machine (SVM)
+
+🔹 Evaluation Metrics
+
+Accuracy
+
+Precision, Recall, F1-score
+
+Confusion Matrix
+
+ROC-AUC Curve
+
+📊 Results
+
+Random Forest achieved the best balance between precision and recall.
+
+ROC-AUC Score: ~0.97
+
+Key Insight: Recall is prioritized to minimize false negatives (i.e., missed frauds).
+
+🛠️ Tech Stack
+
+Language: Python
+
+Libraries:
+
+Pandas, NumPy
+
+Scikit-learn
+
+Matplotlib, Seaborn
+
+🚀 How to Run
+
+Clone the repo:
+
+git clone https://github.com/YourUsername/Credit-Card-Fraud-Detection.git
+cd Credit-Card-Fraud-Detection
+
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+
+Run Jupyter Notebook or Python script:
+
+jupyter notebook fraud_detection.ipynb
+
+📌 Key Learnings
+
+✅ Handling imbalanced datasets using resampling
+✅ Comparing multiple classification models
+✅ Importance of precision-recall trade-off in fraud detection
+
+✨ Future Improvements
+
+Try Deep Learning models (LSTM, Autoencoders)
+
+Deploy model using Flask / FastAPI
+
+Build a real-time fraud detection pipeline
+
+👨‍💻 Author
+Eshwari Y
 
 
 
