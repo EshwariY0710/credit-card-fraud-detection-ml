@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Transactions</title>
+</head>
+<body>
+  <h2>📤 Upload Transaction File (.csv)</h2>
+
+  <form method="POST" enctype="multipart/form-data">
+    <input type="file" name="file" accept=".csv" required>
+    <button type="submit">Upload & Detect</button>
+  </form>
+
+  {% if table %}
+    <h3>🧾 Detected Results:</h3>
+    {{ table|safe }}
+  {% endif %}
+
+  <a href="{{ url_for('index') }}">← Back to Dashboard</a>
+</body>
+</html>
